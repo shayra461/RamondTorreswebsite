@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Raymond Torres - Crime thriller author of Scarface and The Cocaine Art Exchange. Discover gripping tales from the Las Vegas underworld.">
+  <meta name="keywords" content="Raymond Torres, author, crime thriller, Scarface, Cocaine Art Exchange, Las Vegas, true crime">
+  <title>Raymond Torres | Crime Thriller Author</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">Raymond Torres</div>
+      <button class="mobile-toggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="books.html" class="nav-link">Books</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <img src="images/hero-banner.png" alt="Las Vegas noir cityscape" class="hero-background" loading="eager">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="text-gradient">Welcome to the Dark Side of Las Vegas</h1>
+      <p class="hero-subtitle">Explore the gripping crime thrillers by Raymond Torres</p>
+      <div class="btn-group">
+        <a href="books.html" class="btn btn-primary">Explore Books</a>
+        <a href="about.html" class="btn btn-secondary">Meet the Author</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Books Section -->
+  <section id="books">
+    <div class="container">
+      <div class="section-title animated">
+        <h2 class="text-gradient">Featured Books</h2>
+        <p class="section-subtitle">Dive into the gritty underworld of crime, art, and redemption</p>
+      </div>
+
+      <div class="books-grid">
+        <!-- Scarface Book Card -->
+        <div class="book-card animated" onclick="window.location.href='scarface.html'">
+          <img src="images/scarface-cover.jpg" alt="Scarface book cover" class="book-cover" loading="lazy">
+          <div class="book-info">
+            <h3 class="book-title">Scarface</h3>
+            <p class="book-subtitle">A Tale of Power and Betrayal</p>
+            <p class="book-description">
+              Step into the shadowy world of Las Vegas where power, luxury, and danger collide. 
+              Follow a gripping narrative of ambition, betrayal, and the price of living on the edge.
+            </p>
+            <a href="scarface.html" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+
+        <!-- The Cocaine Art Exchange Book Card -->
+        <div class="book-card animated" onclick="window.location.href='cocaine-art-exchange.html'">
+          <img src="images/cocaine-art-cover.jpg" alt="The Cocaine Art Exchange book cover" class="book-cover" loading="lazy">
+          <div class="book-info">
+            <h3 class="book-title">The Cocaine Art Exchange</h3>
+            <p class="book-subtitle">Robbing Mr. Las Vegas - A True Crime Tale</p>
+            <p class="book-description">
+              An explosive autobiography chronicling an audacious Las Vegas art heist. 
+              A thrilling true crime story that blurs the lines between art, crime, and survival.
+            </p>
+            <a href="cocaine-art-exchange.html" class="btn btn-primary">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About the Author Section -->
+  <section id="about" style="background: linear-gradient(135deg, rgba(30, 58, 95, 0.3) 0%, rgba(10, 22, 40, 0.5) 100%);">
+    <div class="container">
+      <div class="section-title animated">
+        <h2 class="text-gradient">About Raymond Torres</h2>
+        <p class="section-subtitle">Master storyteller of the Las Vegas underworld</p>
+      </div>
+
+      <div class="about-content animated">
+        <div>
+          <img src="images/cocaine-art-cover.jpg" alt="Raymond Torres" class="about-image" loading="lazy">
+        </div>
+        <div class="about-text">
+          <h3>A Life Transformed into Stories</h3>
+          <p>
+            Raymond Torres brings an authentic voice to the crime thriller genre, drawing from 
+            real-life experiences and the gritty realities of Las Vegas. His narratives are not 
+            just stories—they're lived experiences transformed into compelling literature.
+          </p>
+          <p>
+            From the high-stakes world of organized crime to the sophisticated realm of art heists, 
+            Torres crafts tales that are as enlightening as they are entertaining. His work explores 
+            themes of redemption, survival, and the complex moral landscape of the criminal underworld.
+          </p>
+          <p>
+            With a distinctive voice and unflinching honesty, Raymond Torres has established himself 
+            as a powerful new voice in true crime and thriller literature.
+          </p>
+          <a href="about.html" class="btn btn-primary">Read Full Biography</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section id="newsletter" style="background: rgba(212, 175, 55, 0.05);">
+    <div class="container">
+      <div class="section-title animated">
+        <h2 class="text-gradient">Stay Updated</h2>
+        <p class="section-subtitle">Get the latest news on upcoming releases and exclusive content</p>
+      </div>
+
+      <form class="newsletter-form animated" style="max-width: 600px; margin: 0 auto; text-align: center;">
+        <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+          <input 
+            type="email" 
+            placeholder="Enter your email address" 
+            required 
+            style="flex: 1; padding: 1rem 1.5rem; border-radius: 8px; border: 2px solid var(--color-gold); background: rgba(30, 58, 95, 0.3); color: var(--color-cream); font-size: 1rem; min-width: 250px;">
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-title animated">
+        <h2 class="text-gradient">Get in Touch</h2>
+        <p class="section-subtitle">Questions, media inquiries, or just want to connect?</p>
+      </div>
+
+      <div style="text-align: center; max-width: 700px; margin: 0 auto;" class="animated">
+        <p style="font-size: 1.125rem; margin-bottom: 2rem; line-height: 1.8;">
+          Whether you're interested in book signings, media interviews, or simply want to share 
+          your thoughts on the books, Raymond Torres would love to hear from you.
+        </p>
+        <div class="btn-group">
+          <a href="mailto:contact@raymondtorres.com" class="btn btn-primary">Email Raymond</a>
+          <a href="#newsletter" class="btn btn-secondary">Subscribe to Newsletter</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>Raymond Torres</h4>
+        <p>Crime thriller author bringing authentic Las Vegas stories to life through powerful narratives.</p>
+      </div>
+
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="books.html">Books</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Books</h4>
+        <ul class="footer-links">
+          <li><a href="scarface.html">Scarface</a></li>
+          <li><a href="cocaine-art-exchange.html">The Cocaine Art Exchange</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h4>Connect</h4>
+        <ul class="footer-links">
+          <li><a href="mailto:contact@raymondtorres.com">Email</a></li>
+          <li><a href="#newsletter">Newsletter</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Raymond Torres. All rights reserved. | Website designed for showcasing crime thriller literature.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
